@@ -1,5 +1,6 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.ComponentModel;
 using MauiApp1.Models;
+using System.Windows.Input;
 
 namespace MauiApp1.ViewModels
 {
@@ -14,6 +15,11 @@ namespace MauiApp1.ViewModels
         {
             LadoSorteado = 0;
         }
+
+        public ICommand RolarUmDadoCommand => new Command(
+        () => RolarUmDado()
+        );
+
 
         public void RolarUmDado()
         {
